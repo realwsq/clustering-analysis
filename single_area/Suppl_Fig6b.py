@@ -1,7 +1,7 @@
 ###########################################################################
 ### Supplementary code for the paper:
 ### "Rarely categorical, highly separable representations along the cortical hierarchy"
-### L. Posani*, S. Wang*, S. Muscinalli, L. Paninski$, and S. Fusi$ (2026).
+### L. Posani*, S. Wang*, S. Muscinelli, L. Paninski$, and S. Fusi$ (2026).
 ### Relevant: Suppl. Fig.6 b (single-region clustering analysis, selectivity space, varying delta R2 threshold)
 ###     One can vary delta_R2_thres in line 26.
 ###########################################################################

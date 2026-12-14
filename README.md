@@ -3,7 +3,7 @@
 Supplementary code for the paper:
 
 **"Rarely categorical, highly separable representations along the cortical hierarchy"**
-L. Posani\*, S. Wang\*, S. Muscinalli, L. Paninski$, and S. Fusi$ (2026)
+L. Posani\*, S. Wang\*, S. Muscinelli, L. Paninski$, and S. Fusi$ (2026)
 
 \*Equal contribution  $Co-senior authors
 
@@ -54,7 +54,7 @@ pip install numpy pandas scipy scikit-learn matplotlib seaborn tqdm
 
 ## How to run
 
-Each figure script must be run from **within its own folder**, because all data paths are relative to the script's location (e.g., `../data/`). Output figures and intermediate results are saved automatically to subfolders within each script's directory (e.g., `single_area/results_fig3d/`, `multi_area/results_fig3f/`).
+Each figure script must be run from **within its own folder**, because all data paths are relative to the script's location (e.g., `../data/`). Output figures and intermediate results are saved automatically to subfolders within each script's directory (e.g., `single_area/results_fig3d/`, `multi_areas/results_fig3f/`).
 
 **Single-area figures** (e.g.: `Fig3b-d`, `Ext. Data. Fig6`):
 ```bash
@@ -66,7 +66,7 @@ python Suppl_Fig6b.py
 
 **Multi-area figures** (e.g.: `Fig3e-f`, `Ext. Data. Fig7`):
 ```bash
-cd multi_area_clustering_analysis/
+cd multi_areas_clustering_analysis/
 python Fig3ef.py
 ```
 
