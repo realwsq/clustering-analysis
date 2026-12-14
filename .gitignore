@@ -7,8 +7,8 @@ single_area/results_supplfig6/selectivity_space/vary_mfr/*
 **/__pycache__/*
 single_area/Suppl_Fig4a.py
 single_area/Suppl_Fig4b.py
-multi_area/Suppl_Fig7efg.py
-multi_area/results_supplfig7efg/*
-multi_area/results_fig3f/all/*
-multi_area/results_fig3f/random50/*
-multi_area/results_fig3f/random100/*
+multi_areas/Suppl_Fig7efg.py
+multi_areas/results_supplfig7efg/*
+multi_areas/results_fig3f/all/*
+multi_areas/results_fig3f/random50/*
+multi_areas/results_fig3f/random100/*

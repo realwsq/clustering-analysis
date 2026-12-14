@@ -1,7 +1,7 @@
 ###########################################################################
 ### Supplementary code for the paper:
 ### "Rarely categorical, highly separable representations along the cortical hierarchy"
-### L. Posani*, S. Wang*, S. Muscinalli, L. Paninski$, and S. Fusi$ (2026).
+### L. Posani*, S. Wang*, S. Muscinelli, L. Paninski$, and S. Fusi$ (2026).
 ### Relevant: Fig.3b-d, Suppl. Fig.4 (single-region clustering analysis, selectivity space)
 ###########################################################################
 
@@ -47,7 +47,7 @@ if os.path.isfile(os.path.join(res_folder, "results.pk")):
     results = pickle.load(open(os.path.join(res_folder, "results.pk"), 'rb'))
 else:
     results = dict(region=[],   # brain region name
-                ss_z=[],     # z-scored Silhouette Score
+                ss_z=[],        # z-scored Silhouette Score
                 )
     for area in ctx_area_included:
         nis_incmask_area = (nis_incmask_ctx) & (RRR_res_df.acronym == area)
